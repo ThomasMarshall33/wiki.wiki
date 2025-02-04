@@ -8,3 +8,4 @@ What is the Source and Destination MAC address of the packet as it leaves the sw
 
 Why does the Destination MAC of the packet arriving at the switch match the Source MAC of the packet leaving the switch? (3 point)
 Because you are arrving at the same spot that you are leaving from so it ends up being the same because its the same exact place 
+Thomas Marshall 
