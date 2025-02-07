@@ -7,3 +7,4 @@ Document how to save configurations on routers
 goto router and then config then you must click save NVram 
 Enter useful Packet Tracer Tips/Tricks you pick up
 save your work, you can test stuff and ping devices to see if conection is all good 
+Thomas Marshall 
