@@ -1,0 +1,2 @@
+<img width="1470" alt="Screenshot 2025-04-07 at 7 31 11 PM" src="https://github.com/user-attachments/assets/c349bdee-b205-46bc-999d-7432f0ad6575" />
+pcs that aren't on same VLAN cannot ping each other because they aren't on same vlan so they cant connect to each other 
