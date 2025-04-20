@@ -58,3 +58,16 @@ none
 
 challenge five 
 
+Screenshot of successful ping between Clinic PC 1 and Guest Laptop 2 (1 Point)
+
+<img width="1470" alt="Screenshot 2025-04-20 at 5 27 08 PM" src="https://github.com/user-attachments/assets/8f26711b-e41a-4bfd-98c3-6b8995115544" />
+
+
+Description of Troubleshooting Approach you started with and the steps your took (1 Point)
+
+Tried cahning all them to trunk and it did not work so I thought it might be a problem with vlan so I changed that and it worked 
+
+Description of any issues you encountered, mistakes you made, whether another approach would have been better and/or did you combine methods (1 Point)
+
+none 
+
